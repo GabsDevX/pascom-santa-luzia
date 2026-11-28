@@ -1,0 +1,21 @@
+(()=>{"use strict";
+const by=id=>document.getElementById(id);
+const root=by("program-list"),dialog=by("day-dialog");
+const mk=(tag,text,cls)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x};
+const fmt=new Intl.DateTimeFormat("pt-BR",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"});
+const dateObj=s=>new Date(s+"T12:00:00Z");
+const iso=d=>d.toISOString().slice(0,10);
+const short=s=>s.slice(8,10)+"/"+s.slice(5,7);
+const chip=(t,c)=>mk("span",t,"event-chip "+c);
+let lastCell=null;
+function detail(title,text){const e=mk("section",undefined,"day-detail");e.append(mk("h3",title),mk("p",text));return e}
+function openDay(day,p,cell){if(lastCell)lastCell.classList.remove("selected");lastCell=cell;cell.classList.add("selected");by("day-title").textContent=fmt.format(dateObj(day.date));const body=by("day-body");body.replaceChildren();
+if(p)body.append(detail("Pastorais homenageadas / celebração",p));
+if(day.date==="2026-12-01")body.append(detail("Orientação PASCOM","Sugestão: vestimenta preta e, para quem tiver, camisa da pastoral."));
+if(day.note)body.append(detail("Observação",day.note));
+const s=mk("section",undefined,"day-detail");s.append(mk("h3","Equipe PASCOM escalada"));for(const [role,people] of Object.entries(day.assignments)){if(!people.length)continue;s.append(mk("p",role,"role"),mk("p",people.join(", "),"people"))}body.append(s);
+body.append(mk("p","Horários não informados na escala original.","hint"));if(typeof dialog.showModal==="function")dialog.showModal();else dialog.setAttribute("open","");}
+function close(){if(typeof dialog.close==="function")dialog.close();else dialog.removeAttribute("open");if(lastCell)lastCell.focus()}
+by("close-day").onclick=close;by("day-done").onclick=close;dialog.addEventListener("click",e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close()}});
+(async()=>{try{const [p,s]=await Promise.all(["data/central-2026.json","data/trezenario-2026.json"].map(u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()})));const program=new Map(p.program);const days=new Map(s.days.map(d=>[d.date,d]));const ordered=[...days.keys()].sort();const start=dateObj(ordered[0]),end=dateObj(ordered[ordered.length-1]);start.setUTCDate(start.getUTCDate()-start.getUTCDay());end.setUTCDate(end.getUTCDate()+6-end.getUTCDay());const grid=mk("div",undefined,"week-grid");for(const w of ["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"])grid.append(mk("div",w,"week-label"));for(let date=new Date(start);date<=end;date.setUTCDate(date.getUTCDate()+1)){const key=iso(date),day=days.get(key),p=program.get(short(key));const number=mk("span",String(date.getUTCDate()),"day-number");if(date.getUTCDate()===1||key===ordered[0])number.append(mk("span",date.getUTCMonth()===10?"nov":"dez","day-month"));if(!day){const blank=mk("div",undefined,"calendar-cell empty");blank.append(number);grid.append(blank);continue}const cell=mk("button",undefined,"calendar-cell");cell.type="button";cell.append(number);let labels=[];if(p){cell.append(chip(p,"parish"));labels.push(p)}if(day.assignments["Barraca de comida"]?.length){cell.append(chip("Barraca PASCOM","food"));labels.push("Barraca PASCOM")}if(day.assignments.Treinamento?.length){cell.append(chip("Treinamento","training"));labels.push("Treinamento")}if(day.note==="Procissão"){cell.append(chip("Procissão","procession"));labels.push("Procissão")}if(!labels.length){cell.append(chip("Escala PASCOM","parish"));labels.push("Escala PASCOM")}if(key==="2026-12-01"||day.note==="Procissão")cell.classList.add("special");cell.setAttribute("aria-label",fmt.format(dateObj(key))+" — "+labels.join("; "));cell.onclick=()=>openDay(day,p,cell);grid.append(cell)}root.replaceChildren(grid);by("calendar-range").textContent=short(ordered[0])+" a "+short(ordered[ordered.length-1]);}catch(e){root.textContent="Não foi possível carregar o calendário. Atualize a página.";console.error(e)}})();
+})();
