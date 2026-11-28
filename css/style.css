@@ -12,3 +12,32 @@ main{max-width:1080px;padding:20px 24px 28px}.module:not(.calendar-panel),#messa
 @media(max-width:700px){main{padding:8px 12px 18px}.nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:6px 0 8px;margin-bottom:12px}.nav button{font-size:13px;min-height:44px;padding:7px 3px;gap:5px}.nav-icon{font-size:17px}header{padding:14px 12px 15px}header h1{font-size:clamp(22px,5.8vw,30px);line-height:1.15;margin:8px 0}.parish-brand{max-width:400px;margin:auto}.pascom-brand{width:min(240px,75%);margin:6px auto;aspect-ratio:320/122}header #period{font-size:13px;margin:6px 0 0}.panel,.calendar-panel{padding:14px;border-radius:11px;margin-bottom:14px}.calendar-panel{padding:12px}.week-grid{gap:3px}.calendar-cell,.calendar-cell.empty{min-height:64px;padding:5px 3px;border-radius:5px;gap:4px}.day-number{font-size:16px}.day-month{font-size:9px;margin-left:1px}.event-chip{font-size:0;display:block;height:5px;border-radius:3px;padding:0}.event-chip.parish{background:#8d2336}.event-chip.food{background:#398153}.event-chip.training{background:#4e70b3}.event-chip.procession{background:#b88622}.calendar-heading{font-size:16px;padding:8px 0}.week-label{font-size:11px}.calendar-legend{gap:6px 10px;font-size:11px}.food-details #food-list{grid-template-columns:1fr}.food-details{padding:10px}.tiles button{min-height:76px;font-size:15px;padding:10px}.tiles small{font-size:12px}.date{flex-basis:70px}article{padding:10px;gap:10px}dialog{margin:auto auto 0;width:100%;max-width:none;max-height:86dvh;border-radius:18px 18px 0 0;padding:18px 16px max(18px,env(safe-area-inset-bottom));}footer{margin:18px 0;font-size:12px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 @media print{.nav,dialog{display:none!important}}
+
+/* V2.1: spacious desktop calendar and readable mobile agenda */
+.nav{position:static;z-index:auto}
+main{max-width:1320px}
+.calendar-panel{padding:28px}
+.calendar-switch{display:flex;gap:4px;background:#f4eee5;border:1px solid #e1d8ca;border-radius:10px;padding:4px;width:max-content;max-width:100%;margin:0 0 18px}
+.calendar-switch button{width:auto;min-height:44px;margin:0;padding:8px 22px;background:transparent;color:#790e1c;border-radius:7px}
+.calendar-switch button[aria-pressed=true]{background:#790e1c;color:white}
+.week-grid{gap:8px}
+.week-label{font-size:15px;padding:8px}
+.calendar-cell,.calendar-cell.empty{min-height:158px;padding:12px;border-radius:12px;gap:8px}
+.calendar-cell:not(.empty){box-shadow:0 2px 5px #38200f0a}
+.calendar-cell:hover{border-color:#a17c28;background:#fffaf0}
+.calendar-cell.special{background:#fff4d9}
+.calendar-cell .day-number{font-size:24px}
+.calendar-cell .day-month{font-size:12px}
+.event-chip{white-space:normal;overflow:visible;text-overflow:clip;font-size:13px;line-height:1.35;font-weight:600;padding:6px 8px;border-radius:6px;overflow-wrap:anywhere;height:auto}
+.event-chip.parish{border-left:3px solid #8d2336}.event-chip.food{border-left:3px solid #398153}.event-chip.training{border-left:3px solid #4e70b3}.event-chip.procession{border-left:3px solid #b88622}
+.agenda-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.agenda-card{display:flex;align-items:stretch;gap:14px;margin:0;width:100%;padding:14px;text-align:left;background:white;color:#30251f;border:1px solid #ded3c3;border-radius:13px;min-height:112px;box-shadow:0 2px 6px #38200f0a}
+.agenda-card.special{background:#fffaed;border:1px solid #c19542}
+.agenda-date{display:flex;flex-direction:column;justify-content:center;align-items:center;flex:0 0 68px;background:#f5ead7;color:#790e1c;border-radius:9px;line-height:1.2;padding:10px 4px}
+.agenda-date b{font-size:30px;font-weight:750}.agenda-date small{font-size:12px;text-transform:uppercase;margin-top:4px}
+.agenda-content{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0;justify-content:center}
+.agenda-content strong{font-size:16px;line-height:1.35;overflow-wrap:anywhere}.agenda-content small{font-size:12px;color:#67574e;font-weight:500}
+.agenda-tags{display:flex;flex-wrap:wrap;gap:5px}.agenda-tags .event-chip{font-size:12px;display:inline-block}
+.agenda-arrow{align-self:center;font-size:24px;color:#997744;flex:none}
+@media(min-width:701px) and (max-width:1000px){.calendar-cell,.calendar-cell.empty{padding:8px;min-height:150px}.event-chip{font-size:12px;padding:5px}}
+@media(max-width:700px){main{padding:10px 10px 18px}.calendar-panel{padding:12px}.calendar-switch{width:100%;margin-bottom:12px}.calendar-switch button{flex:1;padding:8px 10px}.agenda-list{grid-template-columns:minmax(0,1fr);gap:9px}.agenda-card{min-height:104px;padding:11px;gap:10px}.agenda-date{flex-basis:58px}.agenda-date b{font-size:27px}.agenda-content strong{font-size:16px}.agenda-content small{font-size:12px}.agenda-tags .event-chip{font-size:12px;height:auto;padding:5px 6px;line-height:1.3}.agenda-tags .event-chip.parish{background:#f2e1e4}.agenda-tags .event-chip.food{background:#e2eee4}.agenda-tags .event-chip.training{background:#e3eaf8}.agenda-tags .event-chip.procession{background:#f7e6b6}.week-grid{gap:3px}.week-label{font-size:11px;padding:4px 0}.calendar-cell,.calendar-cell.empty{min-height:66px;padding:5px 3px;gap:4px;border-radius:6px}.calendar-cell .day-number{font-size:17px}.calendar-cell .day-month{font-size:9px}.calendar-cell .event-chip{font-size:0;height:5px;min-height:5px;padding:0;border:0}.calendar-panel .section-top h2{font-size:25px}.calendar-heading{font-size:17px}}
