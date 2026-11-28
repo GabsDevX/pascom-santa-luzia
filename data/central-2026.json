@@ -1,0 +1,115 @@
+{
+  "ingredients": [
+    "Pernil",
+    "Repolho",
+    "Tomate",
+    "Cebola",
+    "Temperos",
+    "Pão",
+    "Linguiça"
+  ],
+  "program": [
+    [
+      "30/11",
+      "Missa de Envio com todas as Pastorais"
+    ],
+    [
+      "01/12",
+      "Terço dos Homens / PASCOM"
+    ],
+    [
+      "02/12",
+      "Acolhida / Pastoral Familiar / Cerimonial"
+    ],
+    [
+      "03/12",
+      "Catequese e Batismo"
+    ],
+    [
+      "04/12",
+      "Mãe Peregrina / Legião de Maria"
+    ],
+    [
+      "05/12",
+      "Coroinhas"
+    ],
+    [
+      "06/12",
+      "MESCE / Liturgia"
+    ],
+    [
+      "07/12",
+      "Dízimo / Pastoral da Criança"
+    ],
+    [
+      "08/12",
+      "Grupo de Oração"
+    ],
+    [
+      "09/12",
+      "Catecumenato / Círculo Bíblico"
+    ],
+    [
+      "10/12",
+      "Apostolado da Oração"
+    ],
+    [
+      "11/12",
+      "Comunidade São Jorge"
+    ],
+    [
+      "12/12",
+      "Comunidade Perpétuo Socorro"
+    ]
+  ],
+  "food": [
+    [
+      "Pela égua, buchada e mocotó",
+      "MESCE e Terço dos Homens"
+    ],
+    [
+      "Torta doce",
+      "Pastoral Familiar e Batismo"
+    ],
+    [
+      "Torta salgada",
+      "Pastoral da Criança, Dízimo, Círculo Bíblico e Mãe Peregrina"
+    ],
+    [
+      "Mini pizza e coxinha",
+      "Terço dos Homens"
+    ],
+    [
+      "Pescaria",
+      "Catequese"
+    ],
+    [
+      "Caldo verde e caldo de pinto",
+      "Liturgia"
+    ],
+    [
+      "Caldo de carne",
+      "Comunidade São Jorge"
+    ],
+    [
+      "Pastel",
+      "Perpétuo Socorro"
+    ],
+    [
+      "Espetinho",
+      "Grupo de Oração"
+    ],
+    [
+      "Refrigerante, suco e água",
+      "Coroinhas"
+    ],
+    [
+      "Mingau de milho, tapioca e canjica",
+      "Legião de Maria e Apostolado da Oração"
+    ],
+    [
+      "Sanduíche de carne de porco",
+      "PASCOM e Acolhida"
+    ]
+  ]
+}
