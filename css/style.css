@@ -41,3 +41,19 @@ main{max-width:1320px}
 .agenda-arrow{align-self:center;font-size:24px;color:#997744;flex:none}
 @media(min-width:701px) and (max-width:1000px){.calendar-cell,.calendar-cell.empty{padding:8px;min-height:150px}.event-chip{font-size:12px;padding:5px}}
 @media(max-width:700px){main{padding:10px 10px 18px}.calendar-panel{padding:12px}.calendar-switch{width:100%;margin-bottom:12px}.calendar-switch button{flex:1;padding:8px 10px}.agenda-list{grid-template-columns:minmax(0,1fr);gap:9px}.agenda-card{min-height:104px;padding:11px;gap:10px}.agenda-date{flex-basis:58px}.agenda-date b{font-size:27px}.agenda-content strong{font-size:16px}.agenda-content small{font-size:12px}.agenda-tags .event-chip{font-size:12px;height:auto;padding:5px 6px;line-height:1.3}.agenda-tags .event-chip.parish{background:#f2e1e4}.agenda-tags .event-chip.food{background:#e2eee4}.agenda-tags .event-chip.training{background:#e3eaf8}.agenda-tags .event-chip.procession{background:#f7e6b6}.week-grid{gap:3px}.week-label{font-size:11px;padding:4px 0}.calendar-cell,.calendar-cell.empty{min-height:66px;padding:5px 3px;gap:4px;border-radius:6px}.calendar-cell .day-number{font-size:17px}.calendar-cell .day-month{font-size:9px}.calendar-cell .event-chip{font-size:0;height:5px;min-height:5px;padding:0;border:0}.calendar-panel .section-top h2{font-size:25px}.calendar-heading{font-size:17px}}
+
+/* V2.2 — unified institutional identity */
+.institutional-header{background:#faf6ee;color:#5c111a;border-bottom:1px solid #d6bc89;padding:24px 20px 22px}
+.brand-lockup{display:flex;justify-content:center;align-items:center;gap:26px;max-width:850px;margin:0 auto 18px}
+.institutional-header .parish-brand{flex:0 1 480px;min-width:0;max-width:480px;margin:0}
+.institutional-header .parish-brand img{display:block;width:100%;height:auto;margin:0;border-radius:5px}
+.institutional-header .eyebrow{color:#790e1c}
+.institutional-header .pascom-brand{flex:0 0 224px;width:224px;max-width:none;aspect-ratio:320/122;margin:0}
+.institutional-header .pascom-brand img{width:100%;max-width:none}
+.brand-lockup:after{content:none}
+.event-heading{max-width:780px;margin:auto;border-top:1px solid #d9c59e;padding-top:13px}
+.institutional-header h1{font:700 clamp(23px,4vw,34px)/1.2 Georgia,serif;color:#691320;margin:0 0 6px}
+.institutional-header #period{font-size:15px;color:#6c5a4b;margin:0;line-height:1.4}
+.institutional-header #org{color:#691320}
+@media(max-width:700px){.institutional-header{padding:14px 12px 15px}.brand-lockup{gap:12px;margin-bottom:12px;max-width:520px}.institutional-header .parish-brand{flex:0 1 65%;max-width:300px}.institutional-header .pascom-brand{flex:0 1 31%;width:31%;max-width:155px}.event-heading{padding-top:10px}.institutional-header h1{font-size:clamp(21px,5.5vw,27px)}.institutional-header #period{font-size:13px}}
+@media(max-width:360px){.brand-lockup{gap:8px}.institutional-header .parish-brand{flex-basis:64%}.institutional-header .pascom-brand{flex-basis:32%}}
