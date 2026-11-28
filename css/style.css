@@ -85,3 +85,7 @@ main:has(#inicio:not([hidden])){max-width:960px;padding-top:18px}
 /* V2.6 — optical alignment of institutional marks */
 .institutional-header .brand-lockup{align-items:center}.institutional-header .pascom-brand{transform:translateY(-3px)}
 @media(max-width:700px){.institutional-header .brand-lockup{gap:14px;justify-content:space-between}.institutional-header .parish-brand{flex:1 1 58%;min-width:0}.institutional-header .pascom-brand{flex:0 1 36%;width:36%;max-width:164px;transform:translateY(-3px)}.parish-wordmark strong{font-size:clamp(16px,4.8vw,28px)}}
+
+/* V2.7 — balanced mobile brand scale, without enlarging the entire header */
+@media(max-width:700px){.institutional-header .brand-lockup{max-width:500px;gap:8px;margin-bottom:12px}.institutional-header .parish-brand{flex:1 1 57%;max-width:none;gap:5px}.parish-symbol{width:clamp(44px,13.5vw,76px);flex-basis:clamp(44px,13.5vw,76px)}.parish-prefix{font-size:clamp(13px,4vw,23px)}.parish-wordmark strong{font-size:clamp(18px,5.2vw,31px);letter-spacing:-.025em}.institutional-header .pascom-brand{flex:0 0 39%;width:39%;max-width:185px;transform:translateY(-2px)}.institutional-header .event-heading{padding-top:10px}.home-heading h2{font-size:24px}.home-heading p{font-size:14px}}
+@media(max-width:360px){.institutional-header .brand-lockup{gap:5px}.parish-symbol{width:40px;flex-basis:40px}.parish-wordmark strong{font-size:17px}.institutional-header .pascom-brand{flex-basis:38%;width:38%}}
