@@ -1,20 +1,30 @@
-# PASCOM Santa Luzia
+# Central PASCOM — Santa Luzia
 
-Central de consulta de escalas da Pastoral da Comunicação da Paróquia Santa Luzia, Teixeira de Freitas–BA.
+Aplicação estática para consulta de escalas e organização do Trezenário de 2026. [Acessar](https://gabsdevx.github.io/pascom-santa-luzia/).
 
-## Primeiro evento
-Trezenário de Santa Luzia 2026 — escala de serviço de 29/11 a 13/12, conforme tabela fornecida. Não contém horários, pois não constam na fonte.
+## Versão 3.0
+- Escala individual e geral, agenda/calendário responsivo, doações, convites e permutas.
+- Formulários geram mensagens para WhatsApp; convites vão ao responsável pelos festeiros, doações e permutas à coordenação. O usuário confirma o envio no WhatsApp. Não há armazenamento central de respostas.
+- Exportação iCalendar de dia inteiro; sem horários inventados. O arquivo é um retrato da escala, não uma assinatura de calendário sincronizada.
+- Memorização opcional do nome apenas no navegador; desmarcar remove o registro local.
+- Validação de duplicidade de atribuições em permutas e avisos de outras atividades no mesmo dia, não de conflito de horário comprovado. A coordenação valida antes de atualizar a escala.
+- Manifesto web e orientação para adicionar à tela inicial. Sem service worker/offline, para evitar servir escalas antigas; acesso à internet necessário.
 
-## Estrutura
-- `index.html`: interface responsiva.
-- `css/style.css`: identidade visual.
-- `js/app.js`: consulta por nome, visualização geral e cópia.
-- `data/trezenario-2026.json`: dados do evento separados da lógica.
+## Estrutura ativa
+- index.html e css/style.css: interface responsiva.
+- js/core-v30.js: carregamento compartilhado dos dados, configuração de contatos, regras de permuta e exportação.
+- js/scale-v30.js: consulta individual e geral.
+- js/central-v30.js: navegação e formulários.
+- js/calendar-v30.js: calendário e agenda.
+- data/trezenario-2026.json: escala oficial, revision e updatedAt.
+- data/central-2026.json: programação e alimentos.
+- manifest.webmanifest e assets/app-icon.svg: identidade para atalho.
 
-Para reutilizar em outra celebração, crie um JSON com o mesmo esquema e ajuste o caminho em `js/app.js`. Para publicar, habilite GitHub Pages em Settings > Pages > Deploy from a branch > main > / (root). Para testar localmente, execute `python -m http.server 8000` na raiz e abra http://localhost:8000.
+## Atualização da escala
+Edite exclusivamente as atribuições confirmadas em data/trezenario-2026.json, incremente revision e atualize updatedAt com timestamp ISO 8601 da alteração. Não altere o carimbo quando a mudança for somente visual. Consulte a coordenação em caso de dúvida. Os horários não constam na fonte original. Os 15 dias incluem a escala de 29/11 e a procissão de 13/12.
+
+## Desenvolvimento
+Execute python -m http.server 8000 na raiz e acesse http://localhost:8000. Para publicar, GitHub Pages usa main / (root). Teste os três formulários sem enviar dados reais e confira os destinatários. O teste automatizado de lógica pode ser executado com node tests/core.test.cjs.
 
 ## Privacidade
-Aplicação estática, sem login, sem coleta de dados e sem banco externo. Os dados publicados no repositório são acessíveis ao público; noindex não constitui controle de acesso. Valide a divulgação com a coordenação e retire os dados do evento quando não forem mais necessários. Remover o arquivo não apaga automaticamente o histórico Git.
-
-## Escopo
-Ferramenta de consulta; não substitui a escala aprovada pela coordenação. Não é um sistema administrativo de edição online.
+Sem login ou banco de dados. Nomes, escalas e contatos publicados estão acessíveis publicamente; noindex não é controle de acesso. As mensagens não são gravadas no site; o WhatsApp recebe os dados quando o usuário escolhe enviar. Confirme a autorização para divulgar os contatos e retire dados quando não forem mais necessários. Arquivos retirados continuam no histórico Git. Não use a aplicação para armazenar comprovantes ou dados sensíveis.
