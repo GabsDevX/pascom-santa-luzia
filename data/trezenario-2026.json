@@ -1,0 +1,255 @@
+{
+  "id": "trezenario-2026",
+  "title": "Trezenário de Santa Luzia 2026",
+  "period": "29 de novembro a 13 de dezembro de 2026",
+  "organization": "PASCOM · Paróquia Santa Luzia",
+  "location": "Teixeira de Freitas – BA",
+  "days": [
+    {
+      "date": "2026-11-29",
+      "assignments": {
+        "Missa": [
+          "Rafael"
+        ],
+        "Barraca de comida": [],
+        "Festa / Suporte": [],
+        "Treinamento": []
+      },
+      "note": "Só missa"
+    },
+    {
+      "date": "2026-11-30",
+      "assignments": {
+        "Missa": [
+          "Thamires",
+          "Giovanna"
+        ],
+        "Barraca de comida": [
+          "Duda",
+          "Layla",
+          "Gabriel"
+        ],
+        "Festa / Suporte": [
+          "Aghatta",
+          "Mari"
+        ],
+        "Treinamento": [
+          "Gabriel",
+          "Giovanna",
+          "Mari"
+        ]
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-01",
+      "assignments": {
+        "Missa": [
+          "Alessandra",
+          "Ellen"
+        ],
+        "Barraca de comida": [],
+        "Festa / Suporte": [
+          "Anna Beatriz",
+          "Tauany"
+        ],
+        "Treinamento": [
+          "Ellen",
+          "Tauany"
+        ]
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "assignments": {
+        "Missa": [
+          "Thamires"
+        ],
+        "Barraca de comida": [],
+        "Festa / Suporte": [
+          "Layla"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-03",
+      "assignments": {
+        "Missa": [
+          "Flavia"
+        ],
+        "Barraca de comida": [],
+        "Festa / Suporte": [
+          "Diego"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-04",
+      "assignments": {
+        "Missa": [
+          "Selma",
+          "Mari"
+        ],
+        "Barraca de comida": [],
+        "Festa / Suporte": [
+          "Thamires"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-05",
+      "assignments": {
+        "Missa": [
+          "Aghatta",
+          "Flavia"
+        ],
+        "Barraca de comida": [
+          "Luizza",
+          "Katyane",
+          "Tauany"
+        ],
+        "Festa / Suporte": [
+          "Alessandra"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-06",
+      "assignments": {
+        "Missa": [
+          "Anna Beatriz",
+          "Selma"
+        ],
+        "Barraca de comida": [],
+        "Festa / Suporte": [
+          "Diego"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-07",
+      "assignments": {
+        "Missa": [
+          "Rafael"
+        ],
+        "Barraca de comida": [],
+        "Festa / Suporte": [
+          "Ellen"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-08",
+      "assignments": {
+        "Missa": [
+          "João Inácio"
+        ],
+        "Barraca de comida": [],
+        "Festa / Suporte": [
+          "Gabriel"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-09",
+      "assignments": {
+        "Missa": [
+          "Katyane"
+        ],
+        "Barraca de comida": [],
+        "Festa / Suporte": [
+          "Mari"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-10",
+      "assignments": {
+        "Missa": [
+          "Luizza"
+        ],
+        "Barraca de comida": [
+          "João Inácio",
+          "Giovanna"
+        ],
+        "Festa / Suporte": [
+          "Ellen"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-11",
+      "assignments": {
+        "Missa": [
+          "Rafael",
+          "Tauany"
+        ],
+        "Barraca de comida": [],
+        "Festa / Suporte": [
+          "Duda"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-12",
+      "assignments": {
+        "Missa": [
+          "Alessandra",
+          "Giovanna"
+        ],
+        "Barraca de comida": [
+          "Diego",
+          "Flavia",
+          "Selma"
+        ],
+        "Festa / Suporte": [
+          "Gabriel"
+        ],
+        "Treinamento": []
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-13",
+      "assignments": {
+        "Missa": [
+          "Anna Beatriz",
+          "Duda",
+          "Rafael",
+          "Katyane"
+        ],
+        "Barraca de comida": [
+          "Luizza",
+          "João Inácio",
+          "Layla"
+        ],
+        "Festa / Suporte": [
+          "Aghatta"
+        ],
+        "Treinamento": []
+      },
+      "note": "Procissão"
+    }
+  ]
+}
