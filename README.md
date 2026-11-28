@@ -2,8 +2,8 @@
 
 Aplicação estática para consulta de escalas e organização do Trezenário de 2026. [Acessar](https://gabsdevx.github.io/pascom-santa-luzia/).
 
-## Versão 3.1
-- Escala individual e geral, agenda/calendário responsivo, doações, convites e permutas.
+## Versão 3.3
+- Escala individual e geral, visualização diária com seletor horizontal no celular, agenda e calendário responsivo, doações, convites e permutas.
 - Formulários geram mensagens para WhatsApp; convites vão ao responsável pelos festeiros, doações e permutas à coordenação. O usuário confirma o envio no WhatsApp. Não há armazenamento central de respostas.
 - Google Calendar: link direto para cada dia, com evento preenchido para confirmação. Eventos salvos não são sincronizados. Apple Calendar/iCloud: assinatura webcal individual, de leitura, atualizada conforme a consulta do cliente ao feed publicado.
 - Memorização opcional do nome apenas no navegador; desmarcar remove o registro local.
@@ -15,7 +15,7 @@ Aplicação estática para consulta de escalas e organização do Trezenário de
 - js/core-v31.js: carregamento compartilhado dos dados, configuração de contatos, regras de permuta e exportação.
 - js/scale-v31.js: consulta individual e geral.
 - js/central-v30.js: navegação e formulários.
-- js/calendar-v30.js: calendário e agenda.
+- js/calendar-v33.js: calendário e agenda.
 - data/trezenario-2026.json: escala oficial, revision e updatedAt.
 - data/central-2026.json: programação e alimentos.
 - manifest.webmanifest e assets/app-icon.svg: identidade para atalho.
