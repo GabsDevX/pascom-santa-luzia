@@ -3,3 +3,6 @@
 .pascom-brand{margin:8px auto 10px}.pascom-brand img{display:block;width:150px;max-width:45vw;height:auto;margin:auto;object-fit:contain}.pascom-brand img[hidden]{display:none!important}
 
 .pascom-brand img{width:320px;max-width:85%;height:auto;margin:0 auto}.pascom-brand{margin:8px auto 12px;max-width:620px}
+
+/* Crop transparent padding from the logo without resampling. */
+.pascom-brand{width:min(320px,85%);aspect-ratio:320/122;overflow:hidden;position:relative;margin:12px auto 10px}.pascom-brand img{position:absolute;width:100%;max-width:none;height:auto;left:0;top:50%;transform:translateY(-50%);margin:0}.pascom-brand:has(img[hidden]){aspect-ratio:auto}.pascom-brand #org{margin:0}header #period{margin:8px 0 0}
