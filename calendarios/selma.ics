@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PASCOM Santa Luzia//Central de Escalas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PASCOM — Selma
+BEGIN:VEVENT
+UID:trezenario-2026-selma-2026-12-04@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:PASCOM — Missa
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Selma\nHorários n
+ ão informados. Confira a escala atual em https://gabsdevx.github.io/pasco
+ m-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-selma-2026-12-06@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PASCOM — Missa
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Selma\nHorários n
+ ão informados. Confira a escala atual em https://gabsdevx.github.io/pasco
+ m-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-selma-2026-12-12@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:PASCOM — Barraca de comida
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Selma\nHorários n
+ ão informados. Confira a escala atual em https://gabsdevx.github.io/pasco
+ m-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

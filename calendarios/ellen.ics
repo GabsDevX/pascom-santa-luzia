@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PASCOM Santa Luzia//Central de Escalas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PASCOM — Ellen
+BEGIN:VEVENT
+UID:trezenario-2026-ellen-2026-12-01@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PASCOM — Missa / Treinamento
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Ellen\nHorários n
+ ão informados. Confira a escala atual em https://gabsdevx.github.io/pasco
+ m-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-ellen-2026-12-07@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:PASCOM — Festa / Suporte
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Ellen\nHorários n
+ ão informados. Confira a escala atual em https://gabsdevx.github.io/pasco
+ m-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-ellen-2026-12-10@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:PASCOM — Festa / Suporte
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Ellen\nHorários n
+ ão informados. Confira a escala atual em https://gabsdevx.github.io/pasco
+ m-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

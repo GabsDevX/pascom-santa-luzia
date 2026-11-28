@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PASCOM Santa Luzia//Central de Escalas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PASCOM — Anna Beatriz
+BEGIN:VEVENT
+UID:trezenario-2026-anna-beatriz-2026-12-01@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PASCOM — Festa / Suporte
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Anna Beatriz\nHor
+ ários não informados. Confira a escala atual em https://gabsdevx.github.
+ io/pascom-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-anna-beatriz-2026-12-06@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PASCOM — Missa
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Anna Beatriz\nHor
+ ários não informados. Confira a escala atual em https://gabsdevx.github.
+ io/pascom-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-anna-beatriz-2026-12-13@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:PASCOM — Missa
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Anna Beatriz\nProc
+ issão\nHorários não informados. Confira a escala atual em https://gabsd
+ evx.github.io/pascom-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

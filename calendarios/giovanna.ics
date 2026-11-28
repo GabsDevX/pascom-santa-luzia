@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PASCOM Santa Luzia//Central de Escalas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PASCOM — Giovanna
+BEGIN:VEVENT
+UID:trezenario-2026-giovanna-2026-11-30@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:PASCOM — Missa / Treinamento
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Giovanna\nHorário
+ s não informados. Confira a escala atual em https://gabsdevx.github.io/pa
+ scom-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-giovanna-2026-12-10@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:PASCOM — Barraca de comida
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Giovanna\nHorário
+ s não informados. Confira a escala atual em https://gabsdevx.github.io/pa
+ scom-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-giovanna-2026-12-12@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:PASCOM — Missa
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Giovanna\nHorário
+ s não informados. Confira a escala atual em https://gabsdevx.github.io/pa
+ scom-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

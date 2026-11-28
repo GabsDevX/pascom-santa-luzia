@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PASCOM Santa Luzia//Central de Escalas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PASCOM — Aghatta
+BEGIN:VEVENT
+UID:trezenario-2026-aghatta-2026-11-30@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:PASCOM — Festa / Suporte
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Aghatta\nHorários
+  não informados. Confira a escala atual em https://gabsdevx.github.io/pas
+ com-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-aghatta-2026-12-05@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:PASCOM — Missa
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Aghatta\nHorários
+  não informados. Confira a escala atual em https://gabsdevx.github.io/pas
+ com-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-aghatta-2026-12-13@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:PASCOM — Festa / Suporte
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: Aghatta\nProcissã
+ o\nHorários não informados. Confira a escala atual em https://gabsdevx.g
+ ithub.io/pascom-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

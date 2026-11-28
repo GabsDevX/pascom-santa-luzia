@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PASCOM Santa Luzia//Central de Escalas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PASCOM — João Inácio
+BEGIN:VEVENT
+UID:trezenario-2026-joao-inacio-2026-12-08@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:PASCOM — Missa
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: João Inácio\nHor
+ ários não informados. Confira a escala atual em https://gabsdevx.github.
+ io/pascom-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-joao-inacio-2026-12-10@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:PASCOM — Barraca de comida
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: João Inácio\nHor
+ ários não informados. Confira a escala atual em https://gabsdevx.github.
+ io/pascom-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trezenario-2026-joao-inacio-2026-12-13@pascom-santa-luzia
+DTSTAMP:20261128T001316Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:PASCOM — Barraca de comida
+DESCRIPTION:Trezenário de Santa Luzia 2026\nIntegrante: João Inácio\nPro
+ cissão\nHorários não informados. Confira a escala atual em https://gabs
+ devx.github.io/pascom-santa-luzia/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
