@@ -8,33 +8,23 @@ A implementação inicial foi desenvolvida voluntariamente para o Trezenário de
 
 ## Funcionalidades
 
-<img src="assets/editorial/modules.svg" width="100%" alt="Início: Central de acesso e orientações do evento.; Escalas: Consulta individual e geral, memorização opcional do integrante e integração com calendários pessoais.; Programação: Navegação por dia, agenda e calendário; celebrações, equipes e barracas.; Doações: Orientações sobre Pix e preparação de mensagens de contribuição.; Convites: Encaminhamento da relação de famílias festeiras ao responsável.; Permutas: Solicitação de substituições, validação de duplicidades e alertas de atividades na mesma data.">
-
-<details>
-<summary>Versão textual acessível</summary>
-
-- **Início** — Central de acesso e orientações do evento.
-- **Escalas** — Consulta individual e geral, memorização opcional do integrante e integração com calendários pessoais.
-- **Programação** — Navegação por dia, agenda e calendário; celebrações, equipes e barracas.
-- **Doações** — Orientações sobre Pix e preparação de mensagens de contribuição.
-- **Convites** — Encaminhamento da relação de famílias festeiras ao responsável.
-- **Permutas** — Solicitação de substituições, validação de duplicidades e alertas de atividades na mesma data.
-
-</details>
+| Módulo | Finalidade |
+| :--- | :--- |
+| **Início** | Acesso aos serviços e orientações do evento. |
+| **Escalas** | Consulta individual e geral.<br>Seleção salva opcionalmente no dispositivo.<br>Integração com calendários pessoais. |
+| **Programação** | Navegação por dia, agenda e calendário; celebrações, equipes e barracas. |
+| **Doações** | Orientações sobre Pix e preparação de mensagens de contribuição. |
+| **Convites** | Encaminhamento da relação de famílias festeiras ao responsável. |
+| **Permutas** | Solicitação de substituições.<br>Verificação de duplicidades e alertas de atividades na mesma data. |
 
 ### Integrações
 
-<img src="assets/editorial/integrations.svg" width="100%" alt="WhatsApp: Mensagens pré-preenchidas, direcionadas ao responsável de cada módulo e confirmadas pelo usuário.; Google Calendar: Criação de eventos individuais por link direto.; Apple Calendar / iCloud: Assinatura individual da escala publicada em formato iCalendar.; Tela inicial: Manifesto web e ícone próprio para acesso pelo smartphone.">
-
-<details>
-<summary>Versão textual acessível</summary>
-
-- **WhatsApp** — Mensagens pré-preenchidas, direcionadas ao responsável de cada módulo e confirmadas pelo usuário.
-- **Google Calendar** — Criação de eventos individuais por link direto.
-- **Apple Calendar / iCloud** — Assinatura individual da escala publicada em formato iCalendar.
-- **Tela inicial** — Manifesto web e ícone próprio para acesso pelo smartphone.
-
-</details>
+| Serviço | Implementação |
+| :--- | :--- |
+| WhatsApp | Mensagens pré-preenchidas, direcionadas ao responsável de cada módulo e confirmadas pelo usuário. |
+| Google Calendar | Criação de eventos individuais por link direto. |
+| Apple Calendar / iCloud | Assinatura individual da escala publicada em formato iCalendar. |
+| Tela inicial | Manifesto web e ícone próprio para acesso pelo smartphone. |
 
 ## Arquitetura
 
@@ -56,24 +46,19 @@ flowchart TD
 
 ### Estrutura do código — implementação inicial
 
-<img src="assets/editorial/source.svg" width="100%" alt="index.html: Interface e módulos; css/style.css: Identidade visual e responsividade; js/core-v31.js: Configurações, dados, validação e integrações; js/scale-v31.js: Consulta de escalas; js/central-v30.js: Navegação e formulários; js/calendar-v33.js: Programação diária, agenda e calendário; data/: Fonte de dados do evento; calendarios/: Assinaturas individuais; scripts/: Geração de calendários; tests/: Testes de lógica; manifest.webmanifest: Configuração do atalho web">
-
-<details>
-<summary>Versão textual acessível e referências</summary>
-
-- [`index.html`](index.html) — Interface e módulos
-- [`css/style.css`](css/style.css) — Identidade visual e responsividade
-- [`js/core-v31.js`](js/core-v31.js) — Configurações, dados, validação e integrações
-- [`js/scale-v31.js`](js/scale-v31.js) — Consulta de escalas
-- [`js/central-v30.js`](js/central-v30.js) — Navegação e formulários
-- [`js/calendar-v33.js`](js/calendar-v33.js) — Programação diária, agenda e calendário
-- [`data/`](data/) — Fonte de dados do evento
-- [`calendarios/`](calendarios/) — Assinaturas individuais
-- [`scripts/`](scripts/) — Geração de calendários
-- [`tests/`](tests/) — Testes de lógica
-- [`manifest.webmanifest`](manifest.webmanifest) — Configuração do atalho web
-
-</details>
+| Caminho | Responsabilidade |
+| :--- | :--- |
+| [`index.html`](index.html) | Interface e módulos |
+| [`css/style.css`](css/style.css) | Identidade visual e responsividade |
+| [`js/core-v31.js`](js/core-v31.js) | Configurações, dados, validação e integrações |
+| [`js/scale-v31.js`](js/scale-v31.js) | Consulta de escalas |
+| [`js/central-v30.js`](js/central-v30.js) | Navegação e formulários |
+| [`js/calendar-v33.js`](js/calendar-v33.js) | Programação diária, agenda e calendário |
+| [`data/`](data/) | Fonte de dados do evento |
+| [`calendarios/`](calendarios/) | Assinaturas individuais |
+| [`scripts/`](scripts/) | Geração de calendários |
+| [`tests/`](tests/) | Testes de lógica |
+| [`manifest.webmanifest`](manifest.webmanifest) | Configuração do atalho web |
 
 ## Desenvolvimento
 
