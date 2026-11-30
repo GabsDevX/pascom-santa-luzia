@@ -1,31 +1,108 @@
 <div align="center">
   <img src="assets/editorial/cover.svg" width="100%" alt="Central PASCOM — Santa Luzia">
   <p>Aplicação web para gestão de escalas, programação e comunicação pastoral.</p>
-  <p><a href="https://gabsdevx.github.io/pascom-santa-luzia/"><strong>Acessar aplicação ↗</strong></a> &nbsp; · &nbsp; <a href="docs/MAINTENANCE.md">Manutenção</a></p>
+  <p><a href="https://gabsdevx.github.io/pascom-santa-luzia/"><strong>Acessar aplicação</strong></a> · <a href="#funcionalidades">Funcionalidades</a> · <a href="#arquitetura">Arquitetura</a> · <a href="#manutenção">Manutenção</a></p>
 </div>
+
+A implementação inicial foi desenvolvida voluntariamente para o Trezenário de Santa Luzia de 2026, em Teixeira de Freitas, Bahia. O acesso é prioritariamente móvel, sem cadastro ou instalação obrigatória. A adaptação a novos eventos requer atualização dos dados e configurações.
 
 ## Funcionalidades
 
-<img src="assets/editorial/features.svg" width="100%" alt="Escalas individuais e coletivas; programação e calendário; solicitações de permuta; doações; convites; integração com calendários e WhatsApp.">
+<img src="assets/editorial/features.svg" width="100%" alt="Seis áreas funcionais da aplicação">
+
+| Módulo | Finalidade |
+| :--- | :--- |
+| **Início** | Central de acesso e orientações do evento. |
+| **Escalas** | Consulta individual e geral, memorização opcional do integrante e integração com calendários pessoais. |
+| **Programação** | Navegação por dia, agenda e calendário; celebrações, equipes e barracas. |
+| **Doações** | Orientações sobre Pix e preparação de mensagens de contribuição. |
+| **Convites** | Encaminhamento da relação de famílias festeiras ao responsável. |
+| **Permutas** | Solicitação de substituições, validação de duplicidades e alertas de atividades na mesma data. |
+
+### Integrações
+
+| Serviço | Implementação |
+| :--- | :--- |
+| WhatsApp | Mensagens pré-preenchidas, direcionadas ao responsável de cada módulo e confirmadas pelo usuário. |
+| Google Calendar | Criação de eventos individuais por link direto. |
+| Apple Calendar / iCloud | Assinatura individual da escala publicada em formato iCalendar. |
+| Tela inicial | Manifesto web e ícone próprio para acesso pelo smartphone. |
 
 ## Arquitetura
 
-<img src="assets/editorial/architecture.svg" width="100%" alt="HTML, CSS e JavaScript consultam arquivos JSON e encaminham ações para WhatsApp e Google Calendar. Calendários ICS são gerados por script. Hospedagem GitHub Pages.">
+<img src="assets/editorial/architecture.svg" width="100%" alt="Componentes da arquitetura web">
 
-Aplicação responsiva, sem backend ou banco de dados remoto. A implementação inicial atende ao Trezenário de Santa Luzia de 2026; novos eventos exigem adaptação dos dados e das configurações.
+A aplicação utiliza HTML5, CSS3, JavaScript e arquivos JSON, sem backend, banco de dados remoto ou dependências de execução externas. O GitHub Pages hospeda os recursos estáticos.
+
+```mermaid
+flowchart TD
+    U["Integrante · Smartphone / Desktop"] --> UI["Interface responsiva"]
+    UI --> CORE["Núcleo JavaScript"]
+    CORE --> DATA["Escalas e programação · JSON"]
+    CORE --> WA["WhatsApp · encaminhamento"]
+    CORE --> GC["Google Calendar"]
+    UI --> IC["Apple Calendar · assinatura ICS"]
+    DATA --> GEN["Gerador de calendários"]
+    GEN --> IC
+```
+
+### Estrutura do código — implementação inicial
+
+| Caminho | Responsabilidade |
+| :--- | :--- |
+| [`index.html`](index.html) | Interface e módulos |
+| [`css/style.css`](css/style.css) | Identidade visual e responsividade |
+| [`js/core-v31.js`](js/core-v31.js) | Configurações, dados, validação e integrações |
+| [`js/scale-v31.js`](js/scale-v31.js) | Consulta de escalas |
+| [`js/central-v30.js`](js/central-v30.js) | Navegação e formulários |
+| [`js/calendar-v33.js`](js/calendar-v33.js) | Programação diária, agenda e calendário |
+| [`data/`](data/) | Fonte de dados do evento |
+| [`calendarios/`](calendarios/) | Assinaturas individuais |
+| [`scripts/`](scripts/) | Geração de calendários |
+| [`tests/`](tests/) | Testes de lógica |
+| [`manifest.webmanifest`](manifest.webmanifest) | Configuração do atalho web |
 
 ## Desenvolvimento
 
+Execute na raiz do repositório:
+
 ```bash
 python -m http.server 8000
+```
+
+Acesse [localhost:8000](http://localhost:8000). Para executar os testes de lógica, com Node.js instalado:
+
+```bash
 node tests/core.test.cjs
 ```
 
-[Prévia local](http://localhost:8000) · [Estrutura e manutenção](docs/MAINTENANCE.md)
+A publicação utiliza a branch `main`, diretório raiz, pelo GitHub Pages.
 
-## Privacidade
+## Manutenção
 
-Sem cadastro. Nomes, escalas e contatos publicados são públicos. As solicitações são encaminhadas pelo usuário via serviços externos; não há armazenamento central de respostas. Consulte os [limites operacionais](docs/MAINTENANCE.md#limites-operacionais-e-privacidade).
+A escala é mantida sob controle da coordenação. Solicitações de permuta não modificam automaticamente as atribuições.
+
+1. Confirme a alteração com a coordenação.
+2. Atualize [`data/trezenario-2026.json`](data/trezenario-2026.json), incremente `revision` e registre `updatedAt` em ISO 8601.
+3. Regenere os calendários individuais:
+
+   ```bash
+   node scripts/generate-calendars.cjs
+   node tests/core.test.cjs
+   ```
+
+4. Publique o JSON e os calendários regenerados no mesmo commit. O gerador mantém feeds antigos sem eventos quando um integrante deixa a escala.
+
+Não altere a revisão da escala em mudanças exclusivamente visuais. Teste os formulários com dados fictícios, sem enviar mensagens reais.
+
+## Limites operacionais e privacidade
+
+- A aplicação requer internet para consultar os dados publicados e não oferece modo offline dedicado. O cache do navegador pode conservar informações anteriores.
+- Na implementação inicial, os horários não constam na fonte original; os eventos são de dia inteiro. Alertas de permuta indicam possíveis sobreposições de data, não conflitos comprovados de horário.
+- Eventos salvos no Google Calendar não são sincronizados. Assinaturas Apple Calendar dependem da regeneração dos feeds e da frequência de atualização do cliente.
+- Não existe armazenamento central de respostas. A memorização do integrante é opcional e local ao navegador.
+- Nomes, escalas e contatos publicados são acessíveis publicamente. A diretiva noindex não constitui controle de acesso. Confirme autorização de divulgação, não armazene comprovantes ou dados sensíveis e considere que arquivos removidos permanecem no histórico Git.
+
 
 ---
 
