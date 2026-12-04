@@ -1,40 +1,21 @@
 <div align="center">
-  <img src="assets/app-icon.svg" width="76" alt="Central PASCOM">
-
-  <h1>Central PASCOM — Santa Luzia</h1>
-
-  <p><strong>Organização pastoral e gestão de escalas</strong></p>
-  <p>Trezenário de Santa Luzia 2026 · Teixeira de Freitas, Bahia</p>
-
-  <img src="https://img.shields.io/badge/versão-3.3-790e1c?style=flat-square" alt="Versão 3.3">
-  <img src="https://img.shields.io/badge/arquitetura-web%20estática-b58b45?style=flat-square" alt="Arquitetura web estática">
-  <img src="https://img.shields.io/badge/deploy-GitHub%20Pages-24292f?style=flat-square" alt="GitHub Pages">
-
+  <img src="assets/editorial/cover.svg" width="100%" alt="Central PASCOM — Santa Luzia">
+  <p>Aplicação web para gestão de escalas, programação e comunicação pastoral.</p>
   <p><a href="https://gabsdevx.github.io/pascom-santa-luzia/"><strong>Acessar aplicação</strong></a> · <a href="#funcionalidades">Funcionalidades</a> · <a href="#arquitetura">Arquitetura</a> · <a href="#manutenção">Manutenção</a></p>
 </div>
 
----
-
-## Visão geral
-
-A Central PASCOM é uma aplicação web desenvolvida como contribuição voluntária à Pastoral da Comunicação da Paróquia Santa Luzia. Seu objetivo é centralizar informações operacionais anteriormente distribuídas em mensagens e documentos, facilitando a consulta individual e a comunicação com os responsáveis pelas atividades.
-
-A solução foi concebida para acesso prioritário por smartphones, sem exigir cadastro, instalação obrigatória ou infraestrutura de servidor dedicada.
-
-| Período | Integrantes | Atribuições | Módulos |
-| :---: | :---: | :---: | :---: |
-| 29/11–13/12/2026 | 18 | 60 | 6 |
+A implementação inicial foi desenvolvida voluntariamente para o Trezenário de Santa Luzia de 2026, em Teixeira de Freitas, Bahia. O acesso é prioritariamente móvel, sem cadastro ou instalação obrigatória. A adaptação a novos eventos requer atualização dos dados e configurações.
 
 ## Funcionalidades
 
 | Módulo | Finalidade |
 | :--- | :--- |
-| **Início** | Central de acesso e orientações do evento. |
-| **Escalas** | Consulta individual e geral, memorização opcional do integrante e integração com calendários pessoais. |
+| **Início** | Acesso aos serviços e orientações do evento. |
+| **Escalas** | Consulta individual e geral.<br>Seleção salva opcionalmente no dispositivo.<br>Integração com calendários pessoais. |
 | **Programação** | Navegação por dia, agenda e calendário; celebrações, equipes e barracas. |
 | **Doações** | Orientações sobre Pix e preparação de mensagens de contribuição. |
 | **Convites** | Encaminhamento da relação de famílias festeiras ao responsável. |
-| **Permutas** | Solicitação de substituições, validação de duplicidades e alertas de atividades na mesma data. |
+| **Permutas** | Solicitação de substituições.<br>Verificação de duplicidades e alertas de atividades na mesma data. |
 
 ### Integrações
 
@@ -46,6 +27,8 @@ A solução foi concebida para acesso prioritário por smartphones, sem exigir c
 | Tela inicial | Manifesto web e ícone próprio para acesso pelo smartphone. |
 
 ## Arquitetura
+
+<img src="assets/editorial/architecture.svg" width="100%" alt="Componentes da arquitetura web">
 
 A aplicação utiliza HTML5, CSS3, JavaScript e arquivos JSON, sem backend, banco de dados remoto ou dependências de execução externas. O GitHub Pages hospeda os recursos estáticos.
 
@@ -61,7 +44,7 @@ flowchart TD
     GEN --> IC
 ```
 
-### Estrutura ativa
+### Estrutura do código — implementação inicial
 
 | Caminho | Responsabilidade |
 | :--- | :--- |
@@ -95,7 +78,7 @@ A publicação utiliza a branch `main`, diretório raiz, pelo GitHub Pages.
 
 ## Manutenção
 
-A escala é uma fonte de dados controlada editorialmente. Solicitações de permuta não modificam automaticamente as atribuições.
+A escala é mantida sob controle da coordenação. Solicitações de permuta não modificam automaticamente as atribuições.
 
 1. Confirme a alteração com a coordenação.
 2. Atualize [`data/trezenario-2026.json`](data/trezenario-2026.json), incremente `revision` e registre `updatedAt` em ISO 8601.
@@ -112,15 +95,13 @@ Não altere a revisão da escala em mudanças exclusivamente visuais. Teste os f
 
 ## Limites operacionais e privacidade
 
-- A aplicação requer internet e não oferece funcionamento offline, evitando a consulta de escalas antigas.
-- Os horários não constam na fonte original; os eventos são de dia inteiro. Alertas de permuta indicam possíveis sobreposições de data, não conflitos comprovados de horário.
+- A aplicação requer internet para consultar os dados publicados e não oferece modo offline dedicado. O cache do navegador pode conservar informações anteriores.
+- Na implementação inicial, os horários não constam na fonte original; os eventos são de dia inteiro. Alertas de permuta indicam possíveis sobreposições de data, não conflitos comprovados de horário.
 - Eventos salvos no Google Calendar não são sincronizados. Assinaturas Apple Calendar dependem da regeneração dos feeds e da frequência de atualização do cliente.
 - Não existe armazenamento central de respostas. A memorização do integrante é opcional e local ao navegador.
 - Nomes, escalas e contatos publicados são acessíveis publicamente. A diretiva noindex não constitui controle de acesso. Confirme autorização de divulgação, não armazene comprovantes ou dados sensíveis e considere que arquivos removidos permanecem no histórico Git.
 
+
 ---
 
-<div align="center">
-  <strong>Desenvolvimento voluntário · GabsDevX</strong><br>
-  Tecnologia a serviço da organização pastoral.
-</div>
+Desenvolvimento voluntário · [GabsDevX](https://github.com/GabsDevX)
